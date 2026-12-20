@@ -632,6 +632,12 @@
     }
     .stagger-item.visible { opacity: 1; transform: translateY(0); }
 
+    /* Album art images */
+    .release-art img {
+      width: 100%; height: 100%; object-fit: cover;
+      position: absolute; top: 0; left: 0;
+    }
+
     /* Full-width hero */
     .full-width { max-width: none; padding-left: 0; padding-right: 0; }
   </style>
@@ -688,7 +694,7 @@
       <div class="section-header">
         <h2 class="section-title">Latest Releases</h2>
       </div>
-      <div class="releases-grid">
+      <div class="releases-grid" id="releases-grid">
         <div class="release-card stagger-item" onclick="window.open('https://music.apple.com/us/artist/vyst-mark','_blank')">
           <div class="release-art" style="background:linear-gradient(135deg,#1a1a2e,#16213e);">
             <svg width="60" height="60" viewBox="0 0 60 60" fill="none" style="position:absolute;top:50%;left:50%;transform:translate(-50%,-50%)"><circle cx="30" cy="30" r="20" stroke="rgba(245,166,35,0.4)" stroke-width="1"/><circle cx="30" cy="30" r="12" stroke="rgba(245,166,35,0.3)" stroke-width="1"/><circle cx="30" cy="30" r="4" fill="rgba(245,166,35,0.6)"/></svg>
@@ -730,7 +736,7 @@
       <div class="platforms-section">
         <p class="platforms-label">Stream on All Platforms</p>
         <div class="streaming-grid">
-          <a href="https://open.spotify.com/artist/VYST_MARK" target="_blank" rel="noopener" class="stream-card stagger-item">
+          <a href="https://open.spotify.com/artist/2j5AwRGmCBaLSXYXtuQEfP" target="_blank" rel="noopener" class="stream-card stagger-item">
             <div class="stream-icon" style="background:#1DB954;"><svg width="20" height="20" viewBox="0 0 24 24" fill="#fff"><path d="M12 0C5.4 0 0 5.4 0 12s5.4 12 12 12 12-5.4 12-12S18.66 0 12 0zm5.521 17.34c-.24.359-.66.48-1.021.24-2.82-1.74-6.36-2.101-10.561-1.141-.418.122-.779-.179-.899-.539-.12-.421.18-.78.54-.9 4.56-1.021 8.52-.6 11.64 1.32.42.18.479.659.301 1.02zm1.44-3.3c-.301.42-.841.6-1.262.3-3.239-1.98-8.159-2.58-11.939-1.38-.479.12-1.02-.12-1.14-.6-.12-.48.12-1.021.6-1.141C9.6 9.9 15 10.561 18.72 12.84c.361.181.54.78.241 1.2zm.12-3.36C15.24 8.4 8.82 8.16 5.16 9.301c-.6.179-1.2-.181-1.38-.721-.18-.601.18-1.2.72-1.381C8.28 5.869 15.24 6.15 19.38 8.7c.541.3.719 1.02.42 1.561-.299.42-1.02.599-1.559.3l-.16.12z"/></svg></div>
             <div><div class="name">Spotify</div><div class="action">Play on Spotify</div></div>
           </a>
@@ -814,13 +820,13 @@
           <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 17L17 7M17 7H7M17 7v10"/></svg>
         </a>
       </div>
-      <div class="featured-video">
+      <div class="featured-video" id="featured-video">
         <iframe src="https://www.youtube.com/embed/8wEEwKK1GN8?rel=0&modestbranding=1&color=white"
                 title="Ocean Whispers - Vyst Mark" allowfullscreen
                 allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
                 loading="lazy"></iframe>
       </div>
-      <div class="videos-grid">
+      <div class="videos-grid" id="videos-grid">
         <a href="https://www.youtube.com/watch?v=7QqAts5LRwg" target="_blank" rel="noopener" class="video-card stagger-item">
           <div class="video-thumb">
             <img src="https://img.youtube.com/vi/7QqAts5LRwg/hqdefault.jpg" alt="Good Summer Day" loading="lazy">
@@ -990,6 +996,84 @@
       });
     }, { threshold: 0.5 });
     document.querySelectorAll('[data-count]').forEach(el => counterObs.observe(el));
+
+    // ── DYNAMIC DATA LOADING ──
+    (async function loadDynamicData() {
+      try {
+        const res = await fetch('data.json');
+        if (!res.ok) return; // Fall back to static HTML
+        const data = await res.json();
+
+        // ── Render Releases ──
+        if (data.releases && data.releases.length > 0) {
+          const grid = document.getElementById('releases-grid');
+          const gradients = [
+            'linear-gradient(135deg,#1a1a2e,#16213e)',
+            'linear-gradient(135deg,#2a1a3e,#4a2060)',
+            'linear-gradient(135deg,#1b1b2f,#162447)',
+            'linear-gradient(135deg,#0f3460,#533483)',
+            'linear-gradient(135deg,#2d132c,#801336)',
+            'linear-gradient(135deg,#1a1a2e,#0f3460)',
+            'linear-gradient(135deg,#162447,#533483)',
+            'linear-gradient(135deg,#16213e,#2a1a3e)',
+          ];
+          grid.innerHTML = data.releases.slice(0, 10).map((r, i) => {
+            const year = r.release_date ? r.release_date.split('-')[0] : '';
+            const trackInfo = r.total_tracks > 1 ? `${year} &bull; ${r.total_tracks} Tracks` : `${year}`;
+            const artContent = r.image
+              ? `<img src="${r.image}" alt="${r.name}" loading="lazy">`
+              : '';
+            const bg = r.image ? '#1a1a2e' : gradients[i % gradients.length];
+            return `
+              <div class="release-card stagger-item" onclick="window.open('${r.spotify_url}','_blank')">
+                <div class="release-art" style="background:${bg};">
+                  ${artContent}
+                  <div class="play-overlay"><div class="play-circle"><svg viewBox="0 0 24 24"><polygon points="5 3 19 12 5 21"/></svg></div></div>
+                </div>
+                <div class="release-info">
+                  <h3>${r.name}</h3>
+                  <div class="meta"><span>${trackInfo}</span><span>${r.type}</span></div>
+                </div>
+              </div>`;
+          }).join('');
+
+          // Update album count
+          const albumCount = document.querySelector('[data-count]');
+          if (albumCount) albumCount.dataset.count = data.releases.length;
+
+          // Re-observe stagger items
+          grid.querySelectorAll('.stagger-item').forEach(el => staggerObs.observe(el));
+        }
+
+        // ── Render Videos ──
+        if (data.videos && data.videos.length > 0) {
+          // Featured video (most recent)
+          const featured = document.getElementById('featured-video');
+          featured.innerHTML = `
+            <iframe src="https://www.youtube.com/embed/${data.videos[0].id}?rel=0&modestbranding=1&color=white"
+                    title="${data.videos[0].title}" allowfullscreen
+                    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+                    loading="lazy"></iframe>`;
+
+          // Video cards (rest)
+          const vgrid = document.getElementById('videos-grid');
+          vgrid.innerHTML = data.videos.slice(1, 7).map(v => `
+            <a href="${v.url}" target="_blank" rel="noopener" class="video-card stagger-item">
+              <div class="video-thumb">
+                <img src="${v.thumbnail}" alt="${v.title}" loading="lazy">
+                <div class="play-circle"><svg viewBox="0 0 24 24"><polygon points="5 3 19 12 5 21" fill="#000"/></svg></div>
+              </div>
+              <div class="video-info"><h3>${v.title}</h3><div class="meta">Music Video</div></div>
+            </a>`).join('');
+
+          // Re-observe stagger items
+          vgrid.querySelectorAll('.stagger-item').forEach(el => staggerObs.observe(el));
+        }
+      } catch (e) {
+        // data.json not available yet — static HTML is the fallback
+        console.log('Using static content (data.json not available)');
+      }
+    })();
   </script>
 </body>
 </html>
