@@ -38,11 +38,22 @@ def get_spotify_releases(token):
     headers = {"Authorization": f"Bearer {token}"}
     releases = []
     url = f"https://api.spotify.com/v1/artists/{SPOTIFY_ARTIST_ID}/albums"
-    params = {"include_groups": "album,single", "limit": 50, "market": "US"}
+    params = {"include_groups": "album,single", "limit": 10}
 
     while url:
         response = requests.get(url, headers=headers, params=params)
-        response.raise_for_status()
+        if response.status_code != 200:
+            print(f"  Spotify API error {response.status_code}: {response.text[:500]}")
+            # Retry without include_groups if 400 error
+            if response.status_code == 400 and "include_groups" in str(params):
+                print("  Retrying without include_groups...")
+                params = {"limit": 10}
+                response = requests.get(url, headers=headers, params=params)
+                if response.status_code != 200:
+                    print(f"  Retry also failed: {response.status_code}: {response.text[:500]}")
+                    return []
+            else:
+                response.raise_for_status()
         data = response.json()
 
         for album in data["items"]:
