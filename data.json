@@ -1,9 +1,343 @@
 {
-  "last_updated": "2026-12-21T12:24:57.845651Z",
+  "last_updated": "2026-12-21T13:13:34.094749Z",
   "spotify_artist_id": "2j5AwRGmCBaLSXYXtuQEfP",
   "spotify_artist_url": "https://open.spotify.com/artist/2j5AwRGmCBaLSXYXtuQEfP",
   "youtube_channel": "https://www.youtube.com/@VystMark",
-  "releases": [],
+  "releases": [
+    {
+      "name": "What a fool I used to be",
+      "type": "Single",
+      "release_date": "2026-12-15",
+      "total_tracks": 1,
+      "image": "https://i.scdn.co/image/ab67616d0000b273718f95fbd8e3dc6ec7e6b1f4",
+      "spotify_url": "https://open.spotify.com/album/78wcK2DLt0t9NV0SGFcaKS",
+      "id": "78wcK2DLt0t9NV0SGFcaKS"
+    },
+    {
+      "name": "Letzter Sommer in Warnem\u00fcnde",
+      "type": "Single",
+      "release_date": "2026-12-11",
+      "total_tracks": 1,
+      "image": "https://i.scdn.co/image/ab67616d0000b27370916695faabae31228d1c73",
+      "spotify_url": "https://open.spotify.com/album/1FPGLYaAADMQgneIPBvKQu",
+      "id": "1FPGLYaAADMQgneIPBvKQu"
+    },
+    {
+      "name": "In the Grey",
+      "type": "Single",
+      "release_date": "2026-11-21",
+      "total_tracks": 1,
+      "image": "https://i.scdn.co/image/ab67616d0000b273d23ce98a3f46b8c055f93b4d",
+      "spotify_url": "https://open.spotify.com/album/0hpIkTqmMeGmzlmL0H1pyW",
+      "id": "0hpIkTqmMeGmzlmL0H1pyW"
+    },
+    {
+      "name": "Last Train from Berlin",
+      "type": "Single",
+      "release_date": "2026-11-18",
+      "total_tracks": 1,
+      "image": "https://i.scdn.co/image/ab67616d0000b2739c94a62084f2be6acf1bf4b3",
+      "spotify_url": "https://open.spotify.com/album/6kzToewDFsYSqLFhjKFk3Q",
+      "id": "6kzToewDFsYSqLFhjKFk3Q"
+    },
+    {
+      "name": "\u0422\u0451\u043c\u043d\u0430\u044f \u0440\u0435\u043a\u0430",
+      "type": "Single",
+      "release_date": "2026-11-02",
+      "total_tracks": 1,
+      "image": "https://i.scdn.co/image/ab67616d0000b27301d70cedbde8edb112756f82",
+      "spotify_url": "https://open.spotify.com/album/1hkdBnC6Q5AgCVwOBI8i71",
+      "id": "1hkdBnC6Q5AgCVwOBI8i71"
+    },
+    {
+      "name": "Ocean Whispers",
+      "type": "Single",
+      "release_date": "2026-10-28",
+      "total_tracks": 1,
+      "image": "https://i.scdn.co/image/ab67616d0000b27300a9a4d624a50e9fd1ff8290",
+      "spotify_url": "https://open.spotify.com/album/7cHwGaWFOniCtJy1ZC4eh5",
+      "id": "7cHwGaWFOniCtJy1ZC4eh5"
+    },
+    {
+      "name": "The Broker and the Spy",
+      "type": "Single",
+      "release_date": "2026-10-28",
+      "total_tracks": 1,
+      "image": "https://i.scdn.co/image/ab67616d0000b2737077e7f16989e4c63927857f",
+      "spotify_url": "https://open.spotify.com/album/2AcXnvugIhsPGxnTZgDlhl",
+      "id": "2AcXnvugIhsPGxnTZgDlhl"
+    },
+    {
+      "name": "Summer Days",
+      "type": "Album",
+      "release_date": "2026-09-10",
+      "total_tracks": 7,
+      "image": "https://i.scdn.co/image/ab67616d0000b2738cd8ab772a509513d965a7a1",
+      "spotify_url": "https://open.spotify.com/album/0Gfch7MUdhuqckzwOaHBds",
+      "id": "0Gfch7MUdhuqckzwOaHBds"
+    },
+    {
+      "name": "Tik Tak Clock",
+      "type": "Single",
+      "release_date": "2026-08-24",
+      "total_tracks": 6,
+      "image": "https://i.scdn.co/image/ab67616d0000b273552d7085204a2a2624b30168",
+      "spotify_url": "https://open.spotify.com/album/3z3jWUVfqEB4w1q0iSmrLr",
+      "id": "3z3jWUVfqEB4w1q0iSmrLr"
+    },
+    {
+      "name": "Le Grasta Phiren",
+      "type": "Single",
+      "release_date": "2026-08-22",
+      "total_tracks": 1,
+      "image": "https://i.scdn.co/image/ab67616d0000b2732953d2852431630b14bc6c09",
+      "spotify_url": "https://open.spotify.com/album/2OMjnZuxerSBasoCRwmvuL",
+      "id": "2OMjnZuxerSBasoCRwmvuL"
+    },
+    {
+      "name": "\u0417\u0430 \u0438\u0433\u0440\u043e\u0439 \u0432 \"\u041f\u0440\u0435\u0444\u0435\u0440\u0430\u043d\u0441\"",
+      "type": "Single",
+      "release_date": "2026-07-20",
+      "total_tracks": 5,
+      "image": "https://i.scdn.co/image/ab67616d0000b273e40459b93b7f79be014af4d2",
+      "spotify_url": "https://open.spotify.com/album/3GR6CGHRjOzf57X4fDX5eb",
+      "id": "3GR6CGHRjOzf57X4fDX5eb"
+    },
+    {
+      "name": "Red Suitcase, Blue Sky",
+      "type": "Single",
+      "release_date": "2026-06-28",
+      "total_tracks": 1,
+      "image": "https://i.scdn.co/image/ab67616d0000b2733eb847e985b210e2fe2c5714",
+      "spotify_url": "https://open.spotify.com/album/5kn7PK0qmAPSRTAS2BIZkZ",
+      "id": "5kn7PK0qmAPSRTAS2BIZkZ"
+    },
+    {
+      "name": "She Wants to Dance (Alternate Take)",
+      "type": "Single",
+      "release_date": "2026-05-25",
+      "total_tracks": 1,
+      "image": "https://i.scdn.co/image/ab67616d0000b27348ddb32dac3fbac47f5726f2",
+      "spotify_url": "https://open.spotify.com/album/3UJyQEmvN9d6bOD3a1sPn4",
+      "id": "3UJyQEmvN9d6bOD3a1sPn4"
+    },
+    {
+      "name": "NY Swing",
+      "type": "Single",
+      "release_date": "2026-05-25",
+      "total_tracks": 6,
+      "image": "https://i.scdn.co/image/ab67616d0000b273d5602766084d2b0dfbe73a07",
+      "spotify_url": "https://open.spotify.com/album/5gfxfdc1uOSROaSCelpFPJ",
+      "id": "5gfxfdc1uOSROaSCelpFPJ"
+    },
+    {
+      "name": "Signal Confetti",
+      "type": "Single",
+      "release_date": "2026-05-02",
+      "total_tracks": 1,
+      "image": "https://i.scdn.co/image/ab67616d0000b27309919efd591f6a286f75e77c",
+      "spotify_url": "https://open.spotify.com/album/2VehQrB4fmHLBW6XM3Pur9",
+      "id": "2VehQrB4fmHLBW6XM3Pur9"
+    },
+    {
+      "name": "Your Eyes",
+      "type": "Single",
+      "release_date": "2026-05-02",
+      "total_tracks": 1,
+      "image": "https://i.scdn.co/image/ab67616d0000b273dca8ef7e4736a91085f24e48",
+      "spotify_url": "https://open.spotify.com/album/0yKlwEv8EJfcczHWJROUTp",
+      "id": "0yKlwEv8EJfcczHWJROUTp"
+    },
+    {
+      "name": "\u0422\u044b \u041e\u0441\u0442\u0430\u043d\u0435\u0448\u044c\u0441\u044f",
+      "type": "Single",
+      "release_date": "2026-04-07",
+      "total_tracks": 1,
+      "image": "https://i.scdn.co/image/ab67616d0000b273c43556c43aca4f98c62378c9",
+      "spotify_url": "https://open.spotify.com/album/0DluiIckfsiECG5lUblQYA",
+      "id": "0DluiIckfsiECG5lUblQYA"
+    },
+    {
+      "name": "Right Drink Rumble",
+      "type": "Single",
+      "release_date": "2026-03-29",
+      "total_tracks": 1,
+      "image": "https://i.scdn.co/image/ab67616d0000b273eb0de499cccd78181bd8fa6d",
+      "spotify_url": "https://open.spotify.com/album/5bkVIwGA8iV0YQiNQGvzs2",
+      "id": "5bkVIwGA8iV0YQiNQGvzs2"
+    },
+    {
+      "name": "La Voz del Mar",
+      "type": "Single",
+      "release_date": "2026-03-17",
+      "total_tracks": 1,
+      "image": "https://i.scdn.co/image/ab67616d0000b2737b62b6a701e4d5c438b39fd2",
+      "spotify_url": "https://open.spotify.com/album/7rg528cJxC3JaTUpSIRuyb",
+      "id": "7rg528cJxC3JaTUpSIRuyb"
+    },
+    {
+      "name": "Lucky Me",
+      "type": "Single",
+      "release_date": "2026-03-17",
+      "total_tracks": 5,
+      "image": "https://i.scdn.co/image/ab67616d0000b273ca24f4288215ab25a69e05a9",
+      "spotify_url": "https://open.spotify.com/album/31vENhdDE2Jlo0cDvl8GaB",
+      "id": "31vENhdDE2Jlo0cDvl8GaB"
+    },
+    {
+      "name": "Postcards",
+      "type": "Single",
+      "release_date": "2026-01-29",
+      "total_tracks": 5,
+      "image": "https://i.scdn.co/image/ab67616d0000b273beb47d880fa0a9d2ea6dd33a",
+      "spotify_url": "https://open.spotify.com/album/1p0Eva8UqzPndrc6ZL0YRx",
+      "id": "1p0Eva8UqzPndrc6ZL0YRx"
+    },
+    {
+      "name": "Velvet Echoes",
+      "type": "Album",
+      "release_date": "2026-01-28",
+      "total_tracks": 8,
+      "image": "https://i.scdn.co/image/ab67616d0000b2732bd4f6eb6251db5199468b5c",
+      "spotify_url": "https://open.spotify.com/album/4lkmGvnJlev4R70K9NKM5f",
+      "id": "4lkmGvnJlev4R70K9NKM5f"
+    },
+    {
+      "name": "\u0417\u0435\u043b\u0451\u043d\u044b\u0435 \u0413\u043b\u0430\u0437\u0430",
+      "type": "Single",
+      "release_date": "2026-01-26",
+      "total_tracks": 1,
+      "image": "https://i.scdn.co/image/ab67616d0000b27361ad5c77ccb59bd7809fa5ca",
+      "spotify_url": "https://open.spotify.com/album/3N6easJieGbL3ISOshYD7x",
+      "id": "3N6easJieGbL3ISOshYD7x"
+    },
+    {
+      "name": "My House",
+      "type": "Album",
+      "release_date": "2026-01-05",
+      "total_tracks": 13,
+      "image": "https://i.scdn.co/image/ab67616d0000b27308487245459854371032f927",
+      "spotify_url": "https://open.spotify.com/album/0b2WV0zhEIFCTsHnpXTc74",
+      "id": "0b2WV0zhEIFCTsHnpXTc74"
+    },
+    {
+      "name": "Toujours avec moi",
+      "type": "Single",
+      "release_date": "2025-12-11",
+      "total_tracks": 6,
+      "image": "https://i.scdn.co/image/ab67616d0000b273f6686245b4391ec52ced0052",
+      "spotify_url": "https://open.spotify.com/album/0sgjUEYHYptrVm44r92WxQ",
+      "id": "0sgjUEYHYptrVm44r92WxQ"
+    },
+    {
+      "name": "House of Bossa",
+      "type": "Album",
+      "release_date": "2025-11-19",
+      "total_tracks": 8,
+      "image": "https://i.scdn.co/image/ab67616d0000b2739695e75f83d5e8b482a0a4db",
+      "spotify_url": "https://open.spotify.com/album/29RtLXeDOUiDAyPjBnwrIg",
+      "id": "29RtLXeDOUiDAyPjBnwrIg"
+    },
+    {
+      "name": "SWINGZ",
+      "type": "Album",
+      "release_date": "2025-11-07",
+      "total_tracks": 11,
+      "image": "https://i.scdn.co/image/ab67616d0000b273738814bfbf44674496843f27",
+      "spotify_url": "https://open.spotify.com/album/6bnNE1fBmWyXciFazPltYw",
+      "id": "6bnNE1fBmWyXciFazPltYw"
+    },
+    {
+      "name": "Wein und Tr\u00e4nen",
+      "type": "Single",
+      "release_date": "2025-10-22",
+      "total_tracks": 5,
+      "image": "https://i.scdn.co/image/ab67616d0000b273cd73faf17ac1fcdcca80eaa9",
+      "spotify_url": "https://open.spotify.com/album/2FRbq6oGKnrYdKzCgyOEew",
+      "id": "2FRbq6oGKnrYdKzCgyOEew"
+    },
+    {
+      "name": "\u0414\u043b\u044f \u0414\u0440\u0443\u0437\u0435\u0439",
+      "type": "Single",
+      "release_date": "2025-10-16",
+      "total_tracks": 1,
+      "image": "https://i.scdn.co/image/ab67616d0000b273396ef8696a96388d8faea910",
+      "spotify_url": "https://open.spotify.com/album/3B4h7ZQbeXlopczBkuvOdf",
+      "id": "3B4h7ZQbeXlopczBkuvOdf"
+    },
+    {
+      "name": "Desert Winds",
+      "type": "Single",
+      "release_date": "2025-10-14",
+      "total_tracks": 1,
+      "image": "https://i.scdn.co/image/ab67616d0000b2737bf3fbbba1deec3d16e93186",
+      "spotify_url": "https://open.spotify.com/album/1kAFfAt8qVhWM2cr5491Vn",
+      "id": "1kAFfAt8qVhWM2cr5491Vn"
+    },
+    {
+      "name": "\u041a\u0430\u043a \u0432 \u0420\u0430\u044e",
+      "type": "Single",
+      "release_date": "2025-10-08",
+      "total_tracks": 1,
+      "image": "https://i.scdn.co/image/ab67616d0000b273537f2246674916f3644a0261",
+      "spotify_url": "https://open.spotify.com/album/0R5sh74IejQ4sk0zqtuMY7",
+      "id": "0R5sh74IejQ4sk0zqtuMY7"
+    },
+    {
+      "name": "Black Sea",
+      "type": "Single",
+      "release_date": "2025-10-02",
+      "total_tracks": 1,
+      "image": "https://i.scdn.co/image/ab67616d0000b273fd09335fbe9232303a8c8e61",
+      "spotify_url": "https://open.spotify.com/album/1HCHYvwhiAnE8wyqGtU2cd",
+      "id": "1HCHYvwhiAnE8wyqGtU2cd"
+    },
+    {
+      "name": "Off The Hook",
+      "type": "Single",
+      "release_date": "2025-10-02",
+      "total_tracks": 1,
+      "image": "https://i.scdn.co/image/ab67616d0000b27384860d0d259b7a0613ecbfce",
+      "spotify_url": "https://open.spotify.com/album/2cgTgWL5LXSxBLhJf15w2e",
+      "id": "2cgTgWL5LXSxBLhJf15w2e"
+    },
+    {
+      "name": "Woven Threads",
+      "type": "Single",
+      "release_date": "2025-09-30",
+      "total_tracks": 1,
+      "image": "https://i.scdn.co/image/ab67616d0000b27374d9a89080078a50f239b543",
+      "spotify_url": "https://open.spotify.com/album/18CaXhZ4HiBV3IPapNTPcY",
+      "id": "18CaXhZ4HiBV3IPapNTPcY"
+    },
+    {
+      "name": "\u0413\u043e\u0440\u043e\u0434 \u0414\u0435\u0442\u0441\u0442\u0432\u0430",
+      "type": "Single",
+      "release_date": "2025-09-22",
+      "total_tracks": 3,
+      "image": "https://i.scdn.co/image/ab67616d0000b273acd88d9a49dde51bfe4a0592",
+      "spotify_url": "https://open.spotify.com/album/2BSTdKhegdAe6wXGb0q4GY",
+      "id": "2BSTdKhegdAe6wXGb0q4GY"
+    },
+    {
+      "name": "Rom y Cola",
+      "type": "Single",
+      "release_date": "2025-09-19",
+      "total_tracks": 1,
+      "image": "https://i.scdn.co/image/ab67616d0000b2739317e96e19605a5190a29af1",
+      "spotify_url": "https://open.spotify.com/album/6rLVK9C5Wq8tSYGdqp6Bw6",
+      "id": "6rLVK9C5Wq8tSYGdqp6Bw6"
+    },
+    {
+      "name": "Povole",
+      "type": "Single",
+      "release_date": "2025-09-12",
+      "total_tracks": 2,
+      "image": "https://i.scdn.co/image/ab67616d0000b2737924b0940d21bf78354f24fd",
+      "spotify_url": "https://open.spotify.com/album/0F34BqujATIpBWtHq5KzNP",
+      "id": "0F34BqujATIpBWtHq5KzNP"
+    }
+  ],
   "videos": [
     {
       "id": "_-kXcWqhF0o",
